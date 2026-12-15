@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#173d48">
+  <meta name="description" content="SMANSIX STUDY BANK — perpustakaan belajar digital SMAN 6 Kota Serang.">
+  <title>SMANSIX STUDY BANK</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="SMANSIX Study Bank beranda">
+      <span class="brand-mark">S<span>+</span></span>
+      <span><b>SMANSIX</b><small>STUDY BANK</small></span>
+    </a>
+    <span class="school-label">SMAN 6 KOTA SERANG</span>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <span class="eyebrow"><span class="dot"></span> DIGITAL LEARNING LIBRARY</span>
+        <h1>Belajar lebih mudah,<br><em>berkembang bersama.</em></h1>
+        <p>Satu tempat untuk menemukan rangkuman, latihan soal, dan referensi belajar siswa SMAN 6 Kota Serang.</p>
+        <a class="hero-link" href="#materi">Jelajahi materi <span>↓</span></a>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="book book-back"></div><div class="book book-front"><span>SSB</span><small>LEARN<br>EVERY DAY</small></div>
+        <div class="spark spark-one">✦</div><div class="spark spark-two">✧</div>
+      </div>
+    </section>
+
+    <section class="notice">
+      <span class="notice-icon">i</span>
+      <p><b>Gunakan materi dengan bijak.</b> Periksa sumber dan kesesuaian materi dengan arahan guru. Materi di website ini merupakan referensi tambahan, bukan pengganti pembelajaran di kelas.</p>
+    </section>
+
+    <section class="content-section" id="materi">
+      <div class="section-heading">
+        <div><span class="eyebrow dark">LEARNING RESOURCES</span><h2>Temukan materi belajar</h2><p>Pilih mata pelajaran atau cari materi yang kamu butuhkan.</p></div>
+        <span class="resource-count" id="resourceCount">0 materi</span>
+      </div>
+
+      <div class="tools">
+        <label class="search-box"><span>⌕</span><input id="searchInput" type="search" placeholder="Cari materi, topik, atau kata kunci..." autocomplete="off"></label>
+        <select id="gradeFilter" aria-label="Filter kelas">
+          <option value="all">Semua kelas</option><option value="X">Kelas X</option><option value="XI">Kelas XI</option><option value="XII">Kelas XII</option>
+        </select>
+      </div>
+
+      <div class="subject-tabs" id="subjectTabs" aria-label="Filter mata pelajaran">
+        <button class="tab active" data-subject="all">Semua</button>
+        <button class="tab" data-subject="Matematika">Matematika</button>
+        <button class="tab" data-subject="Bahasa Indonesia">B. Indonesia</button>
+        <button class="tab" data-subject="Bahasa Inggris">B. Inggris</button>
+        <button class="tab" data-subject="Fisika">Fisika</button>
+        <button class="tab" data-subject="Kimia">Kimia</button>
+        <button class="tab" data-subject="Biologi">Biologi</button>
+        <button class="tab" data-subject="Lainnya">Lainnya</button>
+      </div>
+
+      <div class="resource-grid" id="resourceGrid"></div>
+      <div class="empty-state" id="emptyState">
+        <div class="empty-icon">▤</div>
+        <h3>Materi sedang disiapkan</h3>
+        <p>Belum ada materi yang cocok dengan pencarianmu. Coba kata kunci lain atau kembali lagi nanti.</p>
+      </div>
+    </section>
+
+    <section class="contribute">
+      <div><span class="eyebrow">GROW TOGETHER</span><h2>Punya rangkuman yang bermanfaat?</h2><p>Bagikan materi belajarmu agar bisa membantu teman-teman Smansix. Semua kiriman akan diperiksa sebelum ditampilkan.</p></div>
+      <a class="contribute-button" href="mailto:osis.smansix@example.com?subject=Kontribusi%20SMANSIX%20STUDY%20BANK">Ajukan materi <span>↗</span></a>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-brand"><span class="brand-mark small">S<span>+</span></span><b>SMANSIX STUDY BANK</b></div>
+    <p>Inisiatif pembelajaran digital · OSIS Seksi Bidang 5</p>
+    <small>SMAN 6 Kota Serang</small>
+  </footer>
+
+  <script src="resources.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

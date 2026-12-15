@@ -1,90 +1,58 @@
 <!doctype html>
 <html lang="id">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#173d48">
-  <meta name="description" content="SMANSIX STUDY BANK — perpustakaan belajar digital SMAN 6 Kota Serang.">
-  <title>SMANSIX STUDY BANK</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SMANSIX STUDY BANK — Level Up Your Learning!</title>
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <header class="topbar">
-    <a class="brand" href="#" aria-label="SMANSIX Study Bank beranda">
-      <span class="brand-mark">S<span>+</span></span>
-      <span><b>SMANSIX</b><small>STUDY BANK</small></span>
-    </a>
-    <span class="school-label">SMAN 6 KOTA SERANG</span>
-  </header>
+<header class="top">
+  <a class="logo" href="#"><span class="logo-icon">S6</span><span>SMANSIX <b>STUDY BANK</b></span></a>
+  <nav><a href="#map">PETA BELAJAR</a><a href="#cara">CARA MAIN</a><a class="submit" id="navSubmit" href="#">+ KIRIM MATERI</a></nav>
+</header>
+<main>
+<section class="hero">
+  <div class="sun"></div><div class="cloud cloud-a"></div><div class="cloud cloud-b"></div>
+  <div class="hero-copy">
+    <div class="pill">✦ AREA BELAJAR SMAN 6 KOTA SERANG ✦</div>
+    <h1>SIAP-SIAP<br><span>NAIK LEVEL!</span></h1>
+    <p>Temukan rangkuman, latihan soal, dan catatan dari teman-teman SMANSIX. Pilih levelmu, mulai petualangan belajarmu!</p>
+    <a class="play" href="#map">▶ JELAJAHI MATERI</a>
+    <div class="hero-note">★ BELAJAR BARENG, TUMBUH BARENG ★</div>
+  </div>
+  <div class="hero-art" aria-label="Ilustrasi dunia belajar bawah laut dan platform game">
+    <div class="island"><div class="hill"></div><div class="hill second"></div></div>
+    <div class="block b1">?</div><div class="block b2">★</div><div class="coin">✦</div>
+    <div class="bubble bubble1"></div><div class="bubble bubble2"></div><div class="bubble bubble3"></div>
+    <div class="coral coral1">♣</div><div class="coral coral2">♣</div>
+    <div class="shell">✿</div>
+    <div class="sign">STUDY<br>ZONE!</div>
+  </div>
+</section>
 
-  <main>
-    <section class="hero">
-      <div class="hero-copy">
-        <span class="eyebrow"><span class="dot"></span> DIGITAL LEARNING LIBRARY</span>
-        <h1>Belajar lebih mudah,<br><em>berkembang bersama.</em></h1>
-        <p>Satu tempat untuk menemukan rangkuman, latihan soal, dan referensi belajar siswa SMAN 6 Kota Serang.</p>
-        <a class="hero-link" href="#materi">Jelajahi materi <span>↓</span></a>
-      </div>
-      <div class="hero-art" aria-hidden="true">
-        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
-        <div class="book book-back"></div><div class="book book-front"><span>SSB</span><small>LEARN<br>EVERY DAY</small></div>
-        <div class="spark spark-one">✦</div><div class="spark spark-two">✧</div>
-      </div>
-    </section>
+<div class="ticker"><span>★ RANGKUMAN</span><span>● LATIHAN SOAL</span><span>★ CATATAN SISWA</span><span>● REFERENSI BELAJAR</span><span>★ RANGKUMAN</span></div>
 
-    <section class="notice">
-      <span class="notice-icon">i</span>
-      <p><b>Gunakan materi dengan bijak.</b> Periksa sumber dan kesesuaian materi dengan arahan guru. Materi di website ini merupakan referensi tambahan, bukan pengganti pembelajaran di kelas.</p>
-    </section>
+<section class="map-section" id="map">
+  <div class="section-title"><div><div class="eyebrow">PILIH PETUALANGANMU</div><h2>PETA BELAJAR</h2></div><div class="level-stamp">WORLD 01<br><b>SMANSIX</b></div></div>
+  <div class="filters">
+    <input id="searchInput" type="search" placeholder="🔎 Cari materi atau topik...">
+    <select id="gradeFilter"><option value="">Semua kelas</option><option value="X">Kelas X</option><option value="XI">Kelas XI</option><option value="XII">Kelas XII</option></select>
+    <select id="subjectFilter"><option value="">Semua mapel</option><option>Matematika</option><option>Fisika</option><option>Kimia</option><option>Biologi</option><option>Bahasa Indonesia</option><option>Bahasa Inggris</option><option>Geografi</option><option>Sejarah</option><option>Ekonomi</option><option>Sosiologi</option></select>
+  </div>
+  <div class="worlds" id="resourceList"></div>
+  <div class="empty" id="emptyState"><div class="question-block">?</div><div><b>LEVEL-NYA MASIH KOSONG!</b><p>Belum ada materi yang lolos kurasi. Coba cek lagi nanti, ya!</p></div></div>
+  <div class="count" id="resultCount">0 materi tersedia</div>
+</section>
 
-    <section class="content-section" id="materi">
-      <div class="section-heading">
-        <div><span class="eyebrow dark">LEARNING RESOURCES</span><h2>Temukan materi belajar</h2><p>Pilih mata pelajaran atau cari materi yang kamu butuhkan.</p></div>
-        <span class="resource-count" id="resourceCount">0 materi</span>
-      </div>
-
-      <div class="tools">
-        <label class="search-box"><span>⌕</span><input id="searchInput" type="search" placeholder="Cari materi, topik, atau kata kunci..." autocomplete="off"></label>
-        <select id="gradeFilter" aria-label="Filter kelas">
-          <option value="all">Semua kelas</option><option value="X">Kelas X</option><option value="XI">Kelas XI</option><option value="XII">Kelas XII</option>
-        </select>
-      </div>
-
-      <div class="subject-tabs" id="subjectTabs" aria-label="Filter mata pelajaran">
-        <button class="tab active" data-subject="all">Semua</button>
-        <button class="tab" data-subject="Matematika">Matematika</button>
-        <button class="tab" data-subject="Bahasa Indonesia">B. Indonesia</button>
-        <button class="tab" data-subject="Bahasa Inggris">B. Inggris</button>
-        <button class="tab" data-subject="Fisika">Fisika</button>
-        <button class="tab" data-subject="Kimia">Kimia</button>
-        <button class="tab" data-subject="Biologi">Biologi</button>
-        <button class="tab" data-subject="Lainnya">Lainnya</button>
-      </div>
-
-      <div class="resource-grid" id="resourceGrid"></div>
-      <div class="empty-state" id="emptyState">
-        <div class="empty-icon">▤</div>
-        <h3>Materi sedang disiapkan</h3>
-        <p>Belum ada materi yang cocok dengan pencarianmu. Coba kata kunci lain atau kembali lagi nanti.</p>
-      </div>
-    </section>
-
-    <section class="contribute">
-      <div><span class="eyebrow">GROW TOGETHER</span><h2>Punya rangkuman yang bermanfaat?</h2><p>Bagikan materi belajarmu agar bisa membantu teman-teman Smansix. Semua kiriman akan diperiksa sebelum ditampilkan.</p></div>
-      <a class="contribute-button" href="mailto:osis.smansix@example.com?subject=Kontribusi%20SMANSIX%20STUDY%20BANK">Ajukan materi <span>↗</span></a>
-    </section>
-  </main>
-
-  <footer>
-    <div class="footer-brand"><span class="brand-mark small">S<span>+</span></span><b>SMANSIX STUDY BANK</b></div>
-    <p>Inisiatif pembelajaran digital · OSIS Seksi Bidang 5</p>
-    <small>SMAN 6 Kota Serang</small>
-  </footer>
-
-  <script src="resources.js"></script>
-  <script src="script.js"></script>
-</body>
-</html>
+<section class="contribute" id="cara">
+  <div class="contribute-left"><div class="eyebrow">PUNYA ITEM BAGUS?</div><h2>BAGIKAN<br>POWER-UP-<span>MU!</span></h2><p>Punya rangkuman atau latihan soal sendiri? Kirim ke Study Bank. Tim pengelola akan memeriksa sebelum materinya dibagikan.</p><a class="play yellow" id="contributeLink" href="#">+ KIRIM MATERI</a></div>
+  <div class="steps">
+    <article><span>01</span><b>KIRIM</b><p>Isi formulir dan lampirkan materi belajarmu.</p></article>
+    <article><span>02</span><b>CEK DULU</b><p>Tim kurator memeriksa isi dan kelengkapannya.</p></article>
+    <article><span>03</span><b>TERBIT!</b><p>Materi yang lolos akan masuk ke peta belajar.</p></article>
+  </div>
+</section>
+</main>
+<footer><b>SMANSIX STUDY BANK</b><span>LEVEL UP YOUR LEARNING! · SMAN 6 KOTA SERANG</span><small>Materi merupakan referensi tambahan dan telah melalui proses kurasi pengelola.</small></footer>
+<script src="resources.js"></script><script src="script.js"></script>
+</body></html>
